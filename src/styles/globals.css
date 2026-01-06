@@ -1,28 +1,31 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --color-deep-space: #0a0a0f;
+  --color-void-grey: #1a1a24;
+  --color-cyber-violet: #7c3aed;
+  --color-neon-cyan: #06b6d4;
+
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+}
 
 @layer base {
-  :root {
-    --color-deep-space: #0A0A0F;
-    --color-void-grey: #1A1A24;
-    --color-cyber-violet: #7C3AED;
-    --color-neon-cyan: #06B6D4;
-    --border-radius: 16px;
-    --transition-fast: 150ms;
-  }
-
   body {
-    @apply bg-deep-space text-white antialiased;
+    background-color: var(--color-deep-space);
+    color: white;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 }
 
 @layer utilities {
   .glass-effect {
-    @apply bg-void-grey/30 backdrop-blur-xl border border-white/10;
+    background-color: rgb(26 26 36 / 0.3);
+    backdrop-filter: blur(24px);
+    border: 1px solid rgb(255 255 255 / 0.1);
   }
 
   .neon-glow {
-    box-shadow: 0 0 20px rgba(124, 58, 237, 0.5);
+    box-shadow: 0 0 20px rgb(124 58 237 / 0.5);
   }
 }
