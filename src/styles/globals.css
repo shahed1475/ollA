@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-deep-space: #0A0A0F;
+    --color-void-grey: #1A1A24;
+    --color-cyber-violet: #7C3AED;
+    --color-neon-cyan: #06B6D4;
+    --border-radius: 16px;
+    --transition-fast: 150ms;
+  }
+
+  body {
+    @apply bg-deep-space text-white antialiased;
+  }
+}
+
+@layer utilities {
+  .glass-effect {
+    @apply bg-void-grey/30 backdrop-blur-xl border border-white/10;
+  }
+
+  .neon-glow {
+    box-shadow: 0 0 20px rgba(124, 58, 237, 0.5);
+  }
+}

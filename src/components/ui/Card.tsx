@@ -1,0 +1,18 @@
+import React from 'react';
+
+export interface CardProps {
+  children: React.ReactNode;
+  className?: string;
+  hover?: boolean;
+}
+
+export const Card: React.FC<CardProps> = ({ children, className = '', hover = false }) => {
+  const baseClasses = 'glass-effect rounded-2xl p-6 transition-all duration-fast';
+  const hoverClasses = hover ? 'hover:scale-105 hover:shadow-xl hover:shadow-cyber-violet/20 cursor-pointer' : '';
+
+  return (
+    <div className={`${baseClasses} ${hoverClasses} ${className}`}>
+      {children}
+    </div>
+  );
+};

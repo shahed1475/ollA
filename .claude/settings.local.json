@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --version)",
+      "Bash(psql:*)",
+      "Bash(redis-cli:*)",
+      "Bash(ffmpeg:*)",
+      "Bash(npx create-next-app:*)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --app --use-npm --no-git --import-alias \"@/*\" --yes)",
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(npx prisma init)",
+      "Bash(npm run dev:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
