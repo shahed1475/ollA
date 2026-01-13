@@ -17,7 +17,7 @@ export default function DemoPage() {
     <main className="min-h-screen p-8">
       <div className="container mx-auto max-w-6xl space-y-12">
         <header className="text-center mb-12">
-          <h1 className="text-5xl font-bold bg-gradient-to-r from-cyber-violet to-neon-cyan bg-clip-text text-transparent mb-4">
+          <h1 className="text-5xl font-bold font-serif bg-gradient-to-r from-neon-cyan via-ember-glow to-cyber-violet bg-clip-text text-transparent mb-4">
             UI Components Demo
           </h1>
           <p className="text-gray-400">Phase 0 - Design System Implementation</p>

@@ -13,12 +13,12 @@ export const Button: React.FC<ButtonProps> = ({
   className = '',
   ...props
 }) => {
-  const baseClasses = 'px-6 py-3 rounded-2xl font-medium transition-all duration-fast hover:scale-105 active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed';
+  const baseClasses = 'px-6 py-3 rounded-2xl font-medium tracking-wide transition-all duration-fast hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 disabled:opacity-50 disabled:cursor-not-allowed';
 
   const variants: Record<ButtonVariant, string> = {
-    primary: 'bg-cyber-violet hover:bg-purple-600 text-white shadow-lg hover:shadow-cyber-violet/50',
-    secondary: 'bg-void-grey hover:bg-gray-700 text-white border border-white/10',
-    ghost: 'bg-transparent hover:bg-void-grey/50 text-gray-300 hover:text-white',
+    primary: 'bg-gradient-to-r from-cyber-violet via-ember-glow to-neon-cyan text-deep-space shadow-lg shadow-cyber-violet/30',
+    secondary: 'bg-transparent border border-white/15 text-gray-200 hover:border-neon-cyan/60 hover:text-white',
+    ghost: 'bg-transparent text-gray-300 hover:text-white hover:bg-void-grey/60',
   };
 
   return (

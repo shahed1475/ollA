@@ -1,31 +1,69 @@
 @import "tailwindcss";
 
 @theme {
-  --color-deep-space: #0a0a0f;
-  --color-void-grey: #1a1a24;
-  --color-cyber-violet: #7c3aed;
-  --color-neon-cyan: #06b6d4;
+  --color-deep-space: #0b0a0f;
+  --color-void-grey: #17151b;
+  --color-cyber-violet: #d97745;
+  --color-neon-cyan: #f4c96b;
+  --color-ember-glow: #f4a76b;
+  --color-film-ash: #2a2833;
 
-  --font-sans: ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Avenir Next", "Segoe UI", "Trebuchet MS", "Helvetica Neue",
+    sans-serif;
+  --font-serif: "Didot", "Bodoni MT", "Garamond", "Georgia", serif;
 }
 
 @layer base {
   body {
     background-color: var(--color-deep-space);
+    background-image:
+      radial-gradient(1200px 600px at 15% -10%, rgba(244, 169, 107, 0.18), transparent 60%),
+      radial-gradient(800px 500px at 85% 10%, rgba(217, 119, 69, 0.16), transparent 65%),
+      radial-gradient(1200px 900px at 50% 120%, rgba(36, 34, 44, 0.6), transparent 70%);
+    background-attachment: fixed;
     color: white;
+    font-family: var(--font-sans);
+    position: relative;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image: repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.03) 0,
+      rgba(255, 255, 255, 0.03) 1px,
+      rgba(0, 0, 0, 0) 1px,
+      rgba(0, 0, 0, 0) 3px
+    );
+    opacity: 0.15;
+    mix-blend-mode: soft-light;
+    z-index: 0;
+  }
+
+  body > * {
+    position: relative;
+    z-index: 1;
   }
 }
 
 @layer utilities {
   .glass-effect {
-    background-color: rgb(26 26 36 / 0.3);
-    backdrop-filter: blur(24px);
-    border: 1px solid rgb(255 255 255 / 0.1);
+    background: linear-gradient(
+      135deg,
+      rgba(24, 22, 30, 0.82),
+      rgba(18, 16, 22, 0.62)
+    );
+    backdrop-filter: blur(22px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
   }
 
   .neon-glow {
-    box-shadow: 0 0 20px rgb(124 58 237 / 0.5);
+    box-shadow: 0 0 30px rgba(244, 201, 107, 0.35);
   }
 }

@@ -36,10 +36,10 @@ export const PromptBar: React.FC<PromptBarProps> = ({
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5 }}
     >
-      <div className={`glass-effect rounded-2xl p-2 ${isFocused ? 'ring-2 ring-cyber-violet' : ''}`}>
+      <div className={`glass-effect rounded-2xl p-2 ${isFocused ? 'ring-2 ring-neon-cyan/60' : ''}`}>
         <div className="flex items-center gap-3 px-4">
           {/* Icon */}
-          <Sparkles className={`w-6 h-6 flex-shrink-0 ${isFocused ? 'text-cyber-violet' : 'text-gray-500'} transition-colors`} />
+          <Sparkles className={`w-6 h-6 flex-shrink-0 ${isFocused ? 'text-neon-cyan' : 'text-gray-500'} transition-colors`} />
 
           {/* Input */}
           <input
@@ -59,7 +59,7 @@ export const PromptBar: React.FC<PromptBarProps> = ({
             disabled={!prompt.trim() || disabled}
             className={`flex-shrink-0 p-3 rounded-xl transition-all ${
               prompt.trim() && !disabled
-                ? 'bg-cyber-violet hover:bg-purple-600 text-white scale-100'
+                ? 'bg-gradient-to-r from-cyber-violet to-neon-cyan text-deep-space scale-100'
                 : 'bg-void-grey text-gray-600 scale-90'
             }`}
           >

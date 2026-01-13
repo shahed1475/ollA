@@ -15,9 +15,25 @@ model User {
   email         String    @unique
   name          String?
   passwordHash  String
+  emailVerified DateTime?
+  onboardingCompleted Boolean @default(false)
   credits       Int       @default(100)
   projects      Project[]
   createdAt     DateTime  @default(now())
+}
+
+enum TokenType {
+  EMAIL_VERIFICATION
+  PASSWORD_RESET
+}
+
+model VerificationToken {
+  id         String    @id @default(cuid())
+  identifier String
+  token      String    @unique
+  type       TokenType
+  expiresAt  DateTime
+  createdAt  DateTime  @default(now())
 }
 
 model Project {
@@ -35,9 +51,33 @@ model Video {
   projectId     String
   project       Project   @relation(fields: [projectId], references: [id], onDelete: Cascade)
   sourceUrl     String
+  r2Key         String?
   thumbnailUrl  String?
   duration      Float
   transcription Json?
   status        String    @default("processing")
+  edits         EditAction[]
   createdAt     DateTime  @default(now())
+}
+
+enum EditType {
+  TRIM
+}
+
+enum EditStatus {
+  QUEUED
+  APPLIED
+  FAILED
+}
+
+model EditAction {
+  id           String      @id @default(cuid())
+  videoId      String
+  video        Video       @relation(fields: [videoId], references: [id], onDelete: Cascade)
+  type         EditType
+  status       EditStatus  @default(QUEUED)
+  prompt       String
+  startSeconds Float
+  endSeconds   Float
+  createdAt    DateTime    @default(now())
 }

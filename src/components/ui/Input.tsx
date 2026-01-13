@@ -15,7 +15,7 @@ export const Input: React.FC<InputProps> = ({
   className = '',
   ...props
 }) => {
-  const baseClasses = 'w-full px-4 py-3 rounded-xl bg-void-grey border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-cyber-violet focus:ring-2 focus:ring-cyber-violet/50 transition-all';
+  const baseClasses = 'w-full px-4 py-3 rounded-xl bg-void-grey/80 border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-neon-cyan focus:ring-2 focus:ring-neon-cyan/40 transition-all';
 
   const variants: Record<InputVariant, string> = {
     text: '',

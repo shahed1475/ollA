@@ -11,7 +11,10 @@
       "Bash(npm install:*)",
       "Bash(npx prisma init)",
       "Bash(npm run dev:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nPhase 0 Complete: Project Foundation & Design System\n\n✅ COMPLETED TASKS:\n- Next.js 15 + TypeScript + Tailwind CSS 4.0 setup\n- Complete design system with futuristic UI\n- 5 reusable UI components \\(Button, Card, Input, Modal, PromptBar\\)\n- Prisma schema with User, Project, Video models\n- Dashboard layout with hero section and PromptBar\n- Component demo page at /demo\n- Comprehensive documentation\n\n📦 DEPENDENCIES:\n- React 19, Next.js 15, TypeScript 5.7\n- Tailwind CSS 4.0, Framer Motion, Lucide React\n- Prisma, Anthropic SDK, OpenAI SDK\n- Zustand, Zod, React Dropzone\n\n🎨 DESIGN SYSTEM:\n- Custom color palette \\(Deep Space, Void Grey, Cyber Violet, Neon Cyan\\)\n- Glassmorphic UI with backdrop blur effects\n- Smooth animations and transitions\n- Mobile-responsive layouts\n\n⚠️ PENDING:\n- PostgreSQL installation \\(for database migrations\\)\n- Redis installation \\(for job queue\\)\n\n🚀 Ready for Phase 1: Authentication & Video Upload\n\n🤖 Generated with Claude Code\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(docker:*)",
+      "Bash(git commit:*)"
     ]
   }
 }
