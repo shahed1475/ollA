@@ -214,7 +214,7 @@ This is a personal project following the 18-month roadmap. Phase 0 is complete!
 
 ## License
 
-Private project - All rights reserved.
+MIT. See [LICENSE](LICENSE).
 
 ---
 
